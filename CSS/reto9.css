@@ -1,0 +1,148 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#111;
+    color:white;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:#ff9800;
+}
+
+/* ================= HERO ================= */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#ff5722;
+    padding:15px 25px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* ================= SECTIONS ================= */
+.section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.section h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* ================= BENEFICIOS ================= */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:25px;
+    width:220px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* ================= AGENDA ================= */
+.agenda{
+    list-style:none;
+    max-width:500px;
+    margin:auto;
+    text-align:left;
+}
+
+.agenda li{
+    padding:12px;
+    border-bottom:1px solid #ccc;
+}
+
+/* ================= FORMULARIO ================= */
+.formulario{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:400px;
+    margin:auto;
+}
+
+.formulario input{
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.formulario button{
+    padding:15px;
+    background:#ff5722;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.formulario button:hover{
+    background:#e64a19;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
